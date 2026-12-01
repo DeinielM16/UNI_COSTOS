@@ -1,0 +1,200 @@
+<title>Costo laboral en Uruguay</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: una sola columna de lectura tipo libro mayor; tarjetas solo para el reparto, ejemplos numéricos y preguntas */
+:root{
+  --bg:#f6f8f9; --paper:#ffffff; --fg:#1b2329; --muted:#56636d; --line:#d6dde2;
+  --accent:#1f6fb2; --soft:#e4eef7; --gold:#9a6b00;
+  --display:"Bitter",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12181d; --paper:#1a2229; --fg:#e6edf2; --muted:#98a6b1; --line:#2f3b45;
+  --accent:#6cb2ee; --soft:#1d2c3a; --gold:#e3b54f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12181d; --paper:#1a2229; --fg:#e6edf2; --muted:#98a6b1; --line:#2f3b45;
+  --accent:#6cb2ee; --soft:#1d2c3a; --gold:#e3b54f; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:760px;margin:0 auto;padding-block:24px 64px}
+h1,h2,h3{font-family:var(--display);line-height:1.2;text-wrap:balance}
+h1{font-size:2.1rem;margin:.2em 0 .3em}
+h2{font-size:1.5rem;margin:2.4em 0 .5em;padding-top:.6em;border-top:2px solid var(--fg)}
+h3{font-size:1.1rem;margin:1.4em 0 .3em}
+p,li{max-width:65ch}
+.eyebrow{font:500 .75rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.lead{font-size:1.08rem;color:var(--muted)}
+.say{border-left:4px solid var(--accent);padding:.4em 0 .4em 1em;margin:1em 0;font-weight:500}
+.say small{display:block;font:500 .72rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:.2em}
+.box{background:var(--soft);padding:.8em 1em;border-radius:6px;margin:1em 0}
+.box b.tag{font:600 .72rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:.2em}
+.tbl{overflow-x:auto;margin:1em 0}
+table{border-collapse:collapse;width:100%;font-size:.93rem;min-width:420px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 .75rem var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+td.n,th.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.total td{font-weight:600;border-top:2px solid var(--fg)}
+.formula{font-family:var(--mono);background:var(--paper);border:1px solid var(--line);padding:.7em 1em;border-radius:6px;overflow-x:auto;white-space:pre;font-size:.9rem}
+.warn{border:1.5px solid var(--gold);border-radius:6px;padding:.7em 1em;margin:1em 0}
+details{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.6em 1em;margin:.6em 0}
+details summary{cursor:pointer;font-weight:600}
+details[open] summary{margin-bottom:.4em}
+details p{margin:.4em 0}
+.parts{display:grid;gap:10px;margin:1em 0}
+.part{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.8em 1em;min-width:0}
+.part b{font-family:var(--display);font-size:1.1rem}
+.part p{margin:.1em 0 .6em;color:var(--muted);font-size:.92rem}
+.part button{font:600 .9rem var(--body);padding:6px 14px;border-radius:6px;border:none;background:var(--accent);color:var(--paper);cursor:pointer}
+.part button:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.part details{border:none;padding:0;margin:.6em 0 0;background:none}
+.part pre{white-space:pre-wrap;font:.88rem/1.55 var(--body);background:var(--bg);padding:.8em;border-radius:6px;margin:.4em 0 0;max-height:420px;overflow:auto}
+.src{font-size:.82rem;color:var(--muted)}
+a{color:var(--accent)}
+</style>
+
+<main>
+  <div class="eyebrow">Fundamentos de Costos · exposición · Uruguay</div>
+  <h1>Costo laboral en Uruguay</h1>
+  <p class="lead">Sueldos y salarios, horas de trabajo, beneficios sociales y prestación de servicios, vistos desde los costos: cuánto le cuesta de verdad a una empresa uruguaya una persona que trabaja para ella.</p>
+
+  <div class="say"><small>La idea central de toda la exposición</small>Un trabajador de salario mínimo cobra $U 25.383 de sueldo nominal, recibe en mano unos $U 20.400, pero a la empresa le cuesta unos $U 32.100 al mes. Toda la exposición explica de dónde sale esa diferencia.</div>
+  <p class="src">Ejemplo: trabajador sin hijos ni cónyuge a cargo, con datos verificados a noviembre de 2026.</p>
+
+  <h2>Reparto para 3 personas</h2>
+  <p>Cada parte es un mensaje listo para WhatsApp: guion corto, números clave y las 3 preguntas que más probablemente haga la profe.</p>
+  <div class="parts">
+    <div class="part"><b>Persona 1</b><p>Sueldos y salarios · horas de trabajo</p>
+      <button type="button" id="copy-1" data-p="1">Copiar mensaje</button>
+      <details><summary>Ver mensaje</summary><pre id="msg-1"></pre></details></div>
+    <div class="part"><b>Persona 2</b><p>Beneficios sociales · aportes al BPS</p>
+      <button type="button" id="copy-2" data-p="2">Copiar mensaje</button>
+      <details><summary>Ver mensaje</summary><pre id="msg-2"></pre></details></div>
+    <div class="part"><b>Persona 3</b><p>Prestación de servicios · costo total para la empresa · cierre</p>
+      <button type="button" id="copy-3" data-p="3">Copiar mensaje</button>
+      <details><summary>Ver mensaje</summary><pre id="msg-3"></pre></details></div>
+  </div>
+  <p class="src">Lee los tres al menos una vez: si alguien falta mañana, puedes cubrirlo.</p>
+
+  <h2>1 · Sueldos y salarios</h2>
+  <div class="say"><small>Lo que dices</small>La remuneración es el pago por el trabajo en relación de dependencia. <b>Sueldo</b> es la que se paga por mes (mensuales); <b>salario o jornal</b> es la que se paga por día u hora (jornaleros). Para costos importa distinguir el <b>nominal</b> (lo que figura en el recibo antes de descuentos) del <b>líquido</b> (lo que el trabajador cobra en mano).</div>
+  <ul>
+    <li><b>Salario Mínimo Nacional 2026:</b> $U 24.572 de enero a junio y <b>$U 25.383 desde el 1 de julio</b> (Decreto 319/025). Jornal = mensual ÷ 25 = $U 1.015,32. Hora = mensual ÷ 200 = $U 126,92.</li>
+    <li><b>Consejos de Salarios:</b> negociación tripartita (gobierno, empresas y sindicatos) que fija los mínimos de cada sector y categoría y sus aumentos. En la práctica, casi nadie cobra solo el mínimo nacional: rige el mínimo de su rama.</li>
+  </ul>
+  <h3>Del nominal al líquido</h3>
+  <div class="tbl"><table>
+    <tr><th>Concepto (salario mínimo, sin hijos ni cónyuge)</th><th class="n">$U</th></tr>
+    <tr><td>Sueldo nominal</td><td class="n">25.383</td></tr>
+    <tr><td>(−) Aporte jubilatorio 15%</td><td class="n">−3.807</td></tr>
+    <tr><td>(−) FONASA 4,5% (salud)</td><td class="n">−1.142</td></tr>
+    <tr><td>(−) FRL 0,1% (reconversión laboral)</td><td class="n">−25</td></tr>
+    <tr><td>(−) IRPF: no paga, está debajo del mínimo no imponible de 7 BPC ($U 48.048)</td><td class="n">0</td></tr>
+    <tr class="total"><td>Líquido que cobra</td><td class="n">≈ 20.408</td></tr>
+  </table></div>
+  <p class="src">FONASA personal: 3% solo para quien gana hasta 2,5 BPC ($U 17.160; BPC 2026 = $U 6.864). Por encima: 4,5% sin hijos ni cónyuge, 6% con hijos, 6,5% con cónyuge y 8% con ambos.</p>
+
+  <h2>2 · Horas de trabajo</h2>
+  <div class="tbl"><table>
+    <tr><th>Regla</th><th>Uruguay</th></tr>
+    <tr><td>Jornada máxima</td><td>8 horas diarias; 44 semanales en comercio y 48 en industria</td></tr>
+    <tr><td>Hora extra en día hábil</td><td>Se paga con <b>100% de recargo</b> (el doble de la hora común)</td></tr>
+    <tr><td>Hora extra en feriado o día de descanso</td><td>Se paga con <b>150% de recargo</b></td></tr>
+    <tr><td>Feriados pagos</td><td>1 de enero, 1 de mayo, 18 de julio, 25 de agosto y 25 de diciembre (Ley 12.590): se pagan aunque no se trabajen, y si se trabajan se pagan doble</td></tr>
+    <tr><td>Trabajo nocturno</td><td>Entre las 22 y las 6 tiene un recargo adicional</td></tr>
+  </table></div>
+  <div class="box"><b class="tag">Ejemplo con números</b>Hora mínima según el decreto (mínimo ÷ 200): $U 126,92. Hora extra en día hábil: 126,92 × 2 = <b>$U 253,84</b>. En feriado: 126,92 × 2,5 = <b>$U 317,30</b>. Diez horas extra en días hábiles cuestan $U 2.538 de sueldo, más los aportes patronales sobre ese monto.</div>
+  <p class="src">Para un mensual, muchas guías calculan la hora dividiendo entre 190 en comercio o 208 en industria; en comercio daría unos $U 133.</p>
+  <div class="say"><small>Por qué importa en costos</small>Las horas extra convierten la mano de obra en un costo más variable, pero cada hora cuesta el doble. Si las horas extra se vuelven permanentes, puede salir más barato contratar a otra persona.</div>
+
+  <h2>3 · Beneficios sociales</h2>
+  <p>Son pagos y derechos que la ley da al trabajador además de su sueldo. Para la empresa son costos que hay que <b>provisionar</b> (reservar cada mes), aunque se paguen más adelante.</p>
+  <div class="tbl"><table>
+    <tr><th>Beneficio</th><th>Qué es</th><th>Cómo se provisiona por mes</th></tr>
+    <tr><td><b>Aguinaldo</b> (sueldo anual complementario)</td><td>La doceava parte de lo ganado en el año. Se paga en dos partes: junio y diciembre.</td><td>Nominal ÷ 12 ≈ 8,33%</td></tr>
+    <tr><td><b>Licencia anual</b></td><td>20 días de vacaciones pagas por año. A los 5 años de antigüedad se suma 1 día (21) y luego 1 más cada 4 años (22 a los 9).</td><td>El trabajador cobra 12 meses pero trabaja unos 11</td></tr>
+    <tr><td><b>Salario vacacional</b></td><td>Un pago extra igual al 100% del líquido de los días de licencia; se paga antes de salir de vacaciones.</td><td>≈ 20 días de líquido ÷ 12</td></tr>
+    <tr><td><b>Indemnización por despido</b></td><td>Un sueldo por año trabajado (la fracción cuenta como año entero), con un tope de 6, si se despide sin notoria mala conducta.</td><td>Se reserva como riesgo</td></tr>
+    <tr><td><b>Seguridad social</b> (BPS)</td><td>Jubilación, salud (FONASA), seguro de desempleo, asignaciones familiares, licencias por maternidad y paternidad.</td><td>Aportes patronales 12,625%</td></tr>
+    <tr><td><b>Seguro de accidentes</b> (BSE)</td><td>Obligatorio; cubre accidentes y enfermedades del trabajo.</td><td>Prima según el riesgo de la actividad</td></tr>
+  </table></div>
+  <h3>Aportes al BPS</h3>
+  <div class="tbl"><table>
+    <tr><th>Aporte</th><th class="n">Empresa</th><th class="n">Trabajador</th></tr>
+    <tr><td>Jubilatorio</td><td class="n">7,5%</td><td class="n">15%</td></tr>
+    <tr><td>FONASA (salud)</td><td class="n">5%</td><td class="n">3% a 8%</td></tr>
+    <tr><td>FRL (reconversión laboral)</td><td class="n">0,1%</td><td class="n">0,1%</td></tr>
+    <tr><td>Fondo de garantía de créditos laborales</td><td class="n">0,025%</td><td class="n">—</td></tr>
+    <tr class="total"><td>Total (trabajador del ejemplo: FONASA 4,5%)</td><td class="n">12,625%</td><td class="n">19,6%</td></tr>
+  </table></div>
+
+  <h2>4 · Prestación de servicios</h2>
+  <div class="say"><small>Lo que dices</small>No todos los que trabajan para una empresa son empleados. En la <b>prestación (o arrendamiento) de servicios</b>, un profesional o empresa unipersonal hace un trabajo y <b>factura</b>. No hay relación de dependencia: no recibe aguinaldo, licencia, salario vacacional ni despido, y él mismo paga su BPS y sus impuestos.</div>
+  <div class="tbl"><table>
+    <tr><th></th><th>Empleado (dependencia)</th><th>Prestador de servicios</th></tr>
+    <tr><td>Cómo cobra</td><td>Recibo de sueldo</td><td>Factura (con IVA 22%, o monotributo)</td></tr>
+    <tr><td>Aportes al BPS</td><td>Los retiene y paga la empresa</td><td>Los paga él mismo como unipersonal o profesional</td></tr>
+    <tr><td>Beneficios sociales</td><td>Sí: aguinaldo, licencia, vacacional, despido</td><td>No</td></tr>
+    <tr><td>Horario y órdenes</td><td>Sí, está subordinado</td><td>Organiza su trabajo; responde por un resultado</td></tr>
+    <tr><td>Para la empresa es</td><td>Costo fijo con cargas sociales</td><td>Costo más variable: se paga lo que se usa</td></tr>
+  </table></div>
+  <div class="warn"><b>El riesgo:</b> si el "prestador" en realidad cumple horario, recibe órdenes y trabaja solo para esa empresa, es un empleado disfrazado. Por el principio de <b>primacía de la realidad</b>, el BPS puede cobrar los aportes no pagados con multas y recargos, y el trabajador puede reclamar todos los beneficios. Lo que parecía un ahorro termina siendo un costo mayor.</div>
+
+  <h2>5 · Cuánto le cuesta a la empresa un trabajador</h2>
+  <div class="tbl"><table>
+    <tr><th>Costo mensual de un trabajador de salario mínimo</th><th class="n">$U</th></tr>
+    <tr><td>Sueldo nominal</td><td class="n">25.383</td></tr>
+    <tr><td>Aportes patronales BPS 12,625%</td><td class="n">3.205</td></tr>
+    <tr><td>Provisión de aguinaldo (1/12)</td><td class="n">2.115</td></tr>
+    <tr><td>Aportes patronales sobre el aguinaldo</td><td class="n">267</td></tr>
+    <tr><td>Provisión de salario vacacional (20 días de líquido ÷ 12)</td><td class="n">1.134</td></tr>
+    <tr class="total"><td>Costo laboral mensual (sin seguro BSE ni despido)</td><td class="n">≈ 32.104</td></tr>
+  </table></div>
+  <div class="formula">Costo para la empresa:  $U 32.104   (100%)
+Lo que cobra en mano:    $U 20.408   (≈ 64%)
+Diferencia:              $U 11.696   aportes del trabajador + aportes patronales + beneficios provisionados</div>
+  <p>El costo real es <b>un 26,5% más que el sueldo nominal</b>, y todavía falta el seguro de accidentes del BSE, que según la actividad suma algunos cientos de pesos. Como el trabajador se toma 20 días de licencia pagos, el costo por hora efectivamente trabajada es aún mayor.</p>
+  <div class="box"><b class="tag">Dónde va este costo en la contabilidad de costos</b>Si es un operario que transforma el producto: <b>mano de obra directa</b>. Si es supervisor, limpieza o mantenimiento de planta: <b>mano de obra indirecta</b>, dentro de los CIF. Si es la secretaria o el vendedor: no es costo de producción, es <b>gasto</b> administrativo o de ventas. Las cargas sociales siguen al sueldo: van al mismo lugar que él.</div>
+  <p class="src">Criterio usado: el salario vacacional se calcula sin aportes patronales; las fuentes no coinciden en este punto. Si la profe dio otro criterio en clase, manda el de ella.</p>
+
+  <h2>6 · Preguntas difíciles que puede hacer la profe</h2>
+  <details><summary>¿El costo de un trabajador es su sueldo?</summary>
+    <p>No. Al sueldo nominal se suman los aportes patronales (12,625%), el aguinaldo, el salario vacacional, el seguro de accidentes y el riesgo de despido. Un trabajador de salario mínimo le cuesta a la empresa unos $U 32.100 por mes, un 26,5% más que su sueldo.</p></details>
+  <details><summary>¿Por qué el aguinaldo se registra todos los meses si se paga en junio y diciembre?</summary>
+    <p>Porque se genera cada mes que se trabaja. Si la empresa no lo provisiona, los costos de los otros meses quedan subestimados y en junio y diciembre aparecen de golpe. Con la provisión, cada mes y cada producto cargan el costo que realmente les corresponde.</p></details>
+  <details><summary>¿Conviene pagar horas extra o contratar a otra persona?</summary>
+    <p>Depende del volumen. Para un pico ocasional conviene la hora extra, porque no genera costo fijo. Si las horas extra son permanentes, cada una cuesta el doble, mientras que un trabajador nuevo cuesta su sueldo más un 26,5% de cargas: a partir de cierta cantidad de horas, contratar es más barato.</p></details>
+  <details><summary>¿Las cargas sociales son costo fijo o variable?</summary>
+    <p>Siguen al sueldo. Si el sueldo es mensual, son fijas. Si el trabajador cobra por jornal o por pieza producida, son variables. Las horas extra y sus aportes son variables.</p></details>
+  <details><summary>¿Por qué no contratar a todos como prestadores de servicios para ahorrar?</summary>
+    <p>Porque si en la práctica hay subordinación, horario y exclusividad, es una relación laboral encubierta. Por primacía de la realidad, el BPS cobra los aportes atrasados con multas y el trabajador reclama todos los beneficios. El ahorro se convierte en una deuda mayor.</p></details>
+  <details><summary>¿Por qué el trabajador recibe solo el 64% de lo que paga la empresa?</summary>
+    <p>Porque entre los dos financian la seguridad social: jubilación, salud y fondos laborales. A esa diferencia se le llama cuña fiscal. Para el país es protección social; para la empresa es un costo que influye en sus precios y en cuánta gente contrata.</p></details>
+  <details><summary>¿Por qué el FONASA del ejemplo es 4,5% y no 3%?</summary>
+    <p>El 3% rige solo hasta 2,5 BPC ($U 17.160). El salario mínimo lo supera, así que un trabajador sin hijos ni cónyuge aporta 4,5%. Con hijos sería 6% y su líquido bajaría a unos $U 20.027.</p></details>
+  <details><summary>Si sube el salario mínimo, ¿cuánto sube el costo de la empresa?</summary>
+    <p>Más que el sueldo, porque los aportes, el aguinaldo y el vacacional se calculan sobre él. En julio de 2026 el mínimo subió $U 811 y el costo laboral subió unos $U 1.026 por trabajador. Esto sube los costos fijos y el punto de equilibrio de la empresa.</p></details>
+  <details><summary>Con salarios y cargas tan altos, ¿cómo compiten las empresas uruguayas?</summary>
+    <p>Por productividad y valor agregado, no por mano de obra barata: carne con trazabilidad de cada animal, celulosa con alta tecnología, software. Si la mano de obra es cara, cada hora tiene que producir más valor.</p></details>
+
+  <h2>Frase para cerrar</h2>
+  <div class="say"><small>Para quien cierra</small>En Uruguay, la mano de obra es uno de los costos más importantes de cualquier empresa, y el sueldo es solo una parte. Quien no calcula las cargas sociales, los beneficios y las horas extra, pone precios que no cubren sus costos.</div>
+
+  <p class="src">Fuentes: salario mínimo 2026, Decreto 319/025 (<a href="https://www.impo.com.uy/bases/decretos/319-2025">IMPO</a>); tabla de aportes del BPS; jornada y horas extra, MTSS y Decreto 550/989 (<a href="https://www.gub.uy/ministerio-economia-finanzas/institucional/normativas-laborales/normas-laborales">gub.uy</a>); BPC 2026, Decreto 11/026; feriados, Ley 12.590. Licencia, salario vacacional y despido según fuentes secundarias coincidentes.</p>
+</main>
+
+<script>
+var M={
+1:"*PARTE 1: Sueldos, salarios y horas de trabajo* (Uruguay)\n\n*GUION* (aprende las ideas, no palabra por palabra)\n\n1. \"Vamos a explicar cuánto le cuesta de verdad a una empresa uruguaya una persona que trabaja para ella.\"\n\n2. \"SUELDO es la remuneración que se paga por mes. SALARIO o JORNAL es la que se paga por día u hora. El NOMINAL es lo que dice el recibo antes de descuentos; el LÍQUIDO es lo que el trabajador cobra en mano.\"\n\n3. \"El salario mínimo nacional es de $U 25.383 desde julio de 2026. Pero en la práctica rigen los mínimos de cada sector, que se fijan en los Consejos de Salarios: una negociación entre gobierno, empresas y sindicatos.\"\n\n4. \"Del nominal se descuenta 15% de jubilación, FONASA para salud, que va de 3% a 8%, y 0,1% del FRL. Un trabajador de salario mínimo sin hijos aporta 4,5% de FONASA y cobra en mano unos $U 20.400. No paga IRPF, porque está debajo del mínimo no imponible.\"\n\n5. \"La jornada máxima es de 8 horas por día: 44 por semana en comercio y 48 en industria. La hora extra en día hábil se paga con 100% de recargo, o sea el doble; en feriado o día de descanso, con 150%. La hora mínima según el decreto vale $U 126,92, así que la extra vale $U 253,84.\"\n\n*SI TE PREGUNTAN*\n- ¿Qué diferencia hay entre nominal y líquido? → El nominal es antes de descuentos y es lo que usa la empresa para calcular sus costos. El líquido es lo que recibe el trabajador.\n- ¿Conviene pagar horas extra o contratar? → Para un pico ocasional, horas extra, porque no crean un costo fijo. Si son permanentes, cada una cuesta el doble y puede salir más barato contratar.\n- ¿Por qué FONASA 4,5% y no 3%? → El 3% es solo para quien gana hasta 2,5 BPC ($U 17.160). El mínimo lo supera.",
+2:"*PARTE 2: Beneficios sociales y aportes al BPS* (Uruguay)\n\n*GUION*\n\n1. \"Los beneficios sociales son pagos y derechos que la ley da al trabajador además de su sueldo. Para la empresa son costos que hay que provisionar, es decir, reservar cada mes aunque se paguen después.\"\n\n2. \"AGUINALDO: la doceava parte de lo ganado en el año, se paga en junio y diciembre. Cada mes se reserva el 8,33% del sueldo.\"\n\n3. \"LICENCIA: 20 días de vacaciones pagas por año. A los 5 años de antigüedad se suma un día, y luego uno más cada 4 años. SALARIO VACACIONAL: un pago extra igual al líquido de esos días, que se paga antes de salir de vacaciones.\"\n\n4. \"INDEMNIZACIÓN POR DESPIDO: un sueldo por año trabajado, con un tope de 6, si lo despiden sin notoria mala conducta.\"\n\n5. \"Además, la empresa paga aportes patronales al BPS encima del sueldo: 7,5% jubilatorio, 5% FONASA, 0,1% FRL y 0,025% del fondo de garantía. En total, 12,625%. Con eso se financian la jubilación, la salud, el seguro de desempleo y las licencias por maternidad y paternidad. También es obligatorio el seguro de accidentes del BSE.\"\n\n*SI TE PREGUNTAN*\n- ¿Por qué el aguinaldo se registra todos los meses? → Porque se genera cada mes trabajado. Si no se provisiona, los costos de los demás meses quedan bajos y en junio y diciembre aparecen de golpe.\n- ¿Las cargas sociales son costo de producción? → Siguen al sueldo: las del operario son mano de obra directa, las del supervisor son CIF y las de la secretaria son gasto administrativo.\n- ¿Por qué el trabajador recibe solo cerca del 64% de lo que paga la empresa? → Porque entre los dos financian la seguridad social. Se llama cuña fiscal: protección para el trabajador, costo para la empresa.",
+3:"*PARTE 3: Prestación de servicios, costo total y cierre* (Uruguay)\n\n*GUION*\n\n1. \"No todos los que trabajan para una empresa son empleados. En la PRESTACIÓN DE SERVICIOS, un profesional o una empresa unipersonal hace un trabajo y factura, con IVA del 22% o por monotributo. No recibe aguinaldo, licencia, vacacional ni despido, y paga él mismo su BPS y sus impuestos.\"\n\n2. \"Para la empresa, el prestador es un costo más variable: paga solo lo que usa. Pero hay un riesgo: si en la realidad cumple horario, recibe órdenes y trabaja solo para esa empresa, es un empleado disfrazado. Por el principio de primacía de la realidad, el BPS cobra los aportes atrasados con multas y el trabajador reclama sus beneficios.\"\n\n3. \"Juntando todo: un trabajador de salario mínimo tiene un sueldo de $U 25.383. A eso la empresa le suma $U 3.205 de aportes patronales, $U 2.115 de aguinaldo, $U 267 de aportes sobre el aguinaldo y $U 1.134 de salario vacacional. Total: unos $U 32.100 al mes, 26,5% más que el sueldo, y sin contar el seguro de accidentes. Mientras tanto, el trabajador cobra en mano unos $U 20.400.\"\n\n4. CIERRE: \"En Uruguay la mano de obra es uno de los costos más importantes, y el sueldo es solo una parte. Quien no calcula las cargas sociales, los beneficios y las horas extra, pone precios que no cubren sus costos.\"\n\n*SI TE PREGUNTAN*\n- ¿Por qué no contratar a todos como prestadores para ahorrar? → Si hay subordinación y horario es una relación laboral encubierta. El BPS cobra con multas y el trabajador reclama todo: el ahorro se convierte en una deuda mayor.\n- Si sube el salario mínimo, ¿cuánto sube el costo? → Más que el sueldo, porque los aportes y beneficios se calculan sobre él. En julio de 2026 el mínimo subió $U 811 y el costo laboral unos $U 1.026.\n- ¿Los $U 32.100 incluyen todo? → No el seguro de accidentes del BSE, que según la actividad suma algunos cientos de pesos."
+};
+(function(){
+  for(var p=1;p<=3;p++)document.getElementById('msg-'+p).textContent=M[p];
+  document.querySelectorAll('.part button').forEach(function(b){b.addEventListener('click',function(){
+    var t=M[b.dataset.p];
+    function ok(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar mensaje'},1800)}
+    function fallback(){var pre=document.getElementById('msg-'+b.dataset.p);pre.parentNode.open=true;var r=document.createRange();r.selectNodeContents(pre);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Texto seleccionado: cópialo'}
+    try{navigator.clipboard.writeText(t).then(ok,fallback)}catch(e){fallback()}
+  })});
+})();
+</script>
